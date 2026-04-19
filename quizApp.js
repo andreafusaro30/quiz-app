@@ -147,8 +147,6 @@ export function Summary({ route }) {
         <ScrollView contentContainerStyle={styles.sumContainer}>
             <Text style={styles.sumTitle}> Summary </Text>
 
-            <Text style={styles.score}> Score: {score} / {data.length} </Text>
-
             {data.map((q, i) => {
                 const userInput = answers[i];
                 let correct = false;
